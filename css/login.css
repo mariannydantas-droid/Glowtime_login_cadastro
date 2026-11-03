@@ -1,3 +1,154 @@
-a{
-    color: black;
+/* Configurações Gerais da Página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Fundo cinza claro para destacar a caixa branca */
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho Superior Premium */
+.custom-header {
+    background-color: #c49a6c; 
+    height: 70px;
+    color: white;
+}
+
+.header-logo {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.header-title {
+    /* Efeito de texto vazado com contorno branco igual à imagem */
+    color: transparent;
+    -webkit-text-stroke: 1.5px white;
+    letter-spacing: 1px;
+    font-family: 'Georgia', serif; 
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.header-spacer {
+    width: 45px; 
+}
+
+/* Alinhamento do Bloco de Login */
+.login-container {
+    margin-top: 3.5rem;
+    margin-bottom: 3.5rem;
+}
+
+/* O Quadrado de Fundo do Login (Idêntico ao de Cadastro) */
+.login-box {
+    background-color: #ffffff; /* Fundo interno branco */
+    border: 1px solid #e2e8f0; /* Borda sutil */
+    border-radius: 16px;       /* Cantos arredondados elegantes */
+    padding: 2.5rem 2rem;      /* Espaçamento interno confortável */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra leve para dar profundidade */
+    margin-top: 90px; /* Espaço superior para separar do cabeçalho */
+}
+
+.login-title {
+    font-family: 'Nunito', sans-serif; /* A mágica acontece aqui */
+    font-size: 2.3rem;
+    color: #1a1a1a;
+    font-weight: 800; /* Use 700 ou 800 para ficar bem encorpado igual ao seu protótipo */
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-weight: bolder;
+}
+
+
+/* Customização dos Botões Sociais */
+.btn-social {
+    width: 80%; /* Ajustado levemente para caber bem dentro da caixa */
+    border-radius: 50px; 
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.btn-apple {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+.btn-google {
+    background-color: #bcdcfa; 
+    color: #1a436d;
+}
+
+.btn-facebook {
+    background-color: #0a58ca; 
+    color: #ffffff;
+}
+
+/* Inputs do Formulário */
+.custom-label {
+    color: #212529;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.custom-input {
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 1rem;
+}
+
+.custom-input::placeholder {
+    color: #888888;
+}
+
+/* Links Sublinhados */
+.forgot-password-link {
+    color: #000000;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.register-link {
+    color: #000000;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.forgot-password-link:hover, .register-link:hover {
+    color: #333333;
+}
+
+/* Botão principal "Entrar" */
+.btn-submit {
+    background-color: #1552a3; 
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #0f3d7a;
+    color: #ffffff;
 }
